@@ -1,4 +1,4 @@
-# # 🕶️ Never GG
+# 🕶️ Never GG
 
 💻 I build things.  
 🛠 Mostly infrastructure.  
