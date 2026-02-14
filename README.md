@@ -1,4 +1,4 @@
-# 👋 Tan
+# # 🕶️ Never GG
 
 💻 I build things.  
 🛠 Mostly infrastructure.  
